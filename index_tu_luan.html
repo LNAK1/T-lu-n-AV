@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English 7 • Written Practice</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fc;color:#19233a;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(120deg,#174b63,#36a6a0);color:white;padding:30px 20px 62px}.wrap{max-width:1000px;margin:auto}.eyebrow{font-size:12px;letter-spacing:1.5px;font-weight:800;opacity:.8}h1{font-size:clamp(27px,5vw,40px);margin:10px 0}.sub{opacity:.9}
+main{max-width:1000px;margin:-34px auto 50px;padding:0 16px}.shell{display:grid;grid-template-columns:245px 1fr;gap:18px}.side,.content{background:white;border:1px solid #e4e9f2;border-radius:18px;box-shadow:0 12px 32px #1a45540c}.side{padding:18px;height:max-content}.side h3{margin:4px 0 14px}.tab{display:block;width:100%;border:0;border-radius:11px;padding:12px;margin:7px 0;background:#f1f6f8;text-align:left;font:inherit;font-weight:700;color:#263a49;cursor:pointer}.tab.active{background:#def4f0;color:#087b6c}.side p{font-size:12px;color:#758294;line-height:1.5}.content{padding:clamp(17px,3vw,28px)}.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.head h2{margin:4px 0 0}.label{font-size:12px;font-weight:800;letter-spacing:1px;color:#159887}.count{background:#eaf7f4;color:#087b6c;border-radius:30px;padding:8px 12px;font-size:13px;font-weight:800}.section{margin:25px 0 10px;color:#728093;font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:800}.question{padding:17px 0;border-bottom:1px solid #e9edf3}.question:last-child{border:0}.qtitle{font-weight:750;line-height:1.5;margin-bottom:10px}.num{color:#159887;margin-right:6px}textarea{width:100%;min-height:76px;border:1px solid #dce3ec;border-radius:11px;padding:12px;font:inherit;resize:vertical;outline:none}textarea:focus{border-color:#159887;box-shadow:0 0 0 3px #15988718}.hint{font-size:12px;color:#8792a3;margin:7px 0}.answer{display:none;margin-top:10px;padding:12px 14px;background:#eff8f5;border-left:3px solid #159887;border-radius:8px;font-size:14px;line-height:1.55}.answer.show{display:block}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:11px;padding:12px 16px;font:inherit;font-weight:750;cursor:pointer}.primary{background:#159887;color:white}.secondary{background:#edf2f5;color:#263a49}.tip{font-size:13px;color:#718093;line-height:1.55;margin-top:16px}
+@media(max-width:700px){.shell{grid-template-columns:1fr}.side{display:flex;flex-wrap:wrap;gap:7px}.side h3,.side p{width:100%}.tab{width:auto;flex:1;text-align:center;margin:0}}
+@media print{header{padding:15px;background:white;color:#111}.side,.actions,.hint{display:none}.shell{display:block}.content{box-shadow:none;border:0}textarea{min-height:90px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="eyebrow">BÌNH TRỊ ĐÔNG B SECONDARY SCHOOL</div><h1>English 7 · Written Practice</h1><div class="sub">Luyện tập tự luận cuối học kì 1 • Viết câu trả lời theo cách của bạn</div></div></header>
+<main><div class="shell">
+<aside class="side"><h3>Chọn phần luyện tập</h3>
+<button class="tab active" data-part="0">Practice Test 1</button>
+<button class="tab" data-part="1">Practice Test 2</button>
+<button class="tab" data-part="2">Practice Test 3</button>
+<button class="tab" data-part="3">Practice Test 4</button>
+<p>Nhập câu trả lời vào ô trống. Nhấn “Gợi ý đáp án” để tự đối chiếu. Bài làm được giữ trên trang trong lúc bạn chưa tải lại trang.</p></aside>
+<section class="content"><div class="head"><div><div class="label">WRITING WORKSPACE</div><h2 id="title">Practice Test 1</h2></div><div class="count" id="count">0 câu đã viết</div></div>
+<div id="list"></div>
+<div class="actions"><button class="btn primary" id="reveal">Gợi ý đáp án</button><button class="btn secondary" id="hide">Ẩn đáp án</button><button class="btn secondary" id="clear">Xóa bài làm</button><button class="btn secondary" onclick="window.print()">In bài làm</button></div>
+<div class="tip">Lưu ý: Đây là phần luyện viết dựa trên các câu điền dạng từ, cụm từ và viết lại câu trong tài liệu PDF. Hãy tự làm trước khi mở gợi ý. Một số câu có thể có cách diễn đạt tương đương.</div>
+</section></div></main>
+<script>
+const data=[
+{title:"Practice Test 1",groups:[
+["IV. Verb form / Word form",[
+["21. Mai usually ______ one hour painting after school. (spend)","spends"],
+["22. My brother ______ in the clean-up last Sunday. (not join)","did not join / didn't join"],
+["23. The ______ played the violin beautifully last night. (music)","musician"],
+["24. Pho is a ______ Vietnamese dish. (tradition)","traditional"]]],
+["V. Dictionary – Complete the phrases",[
+["25. Our class is visiting ______ this Friday to see paintings by local artists.","an art gallery"],
+["26. The museum wants to protect this beautiful painting. It is a ______ created over 200 years ago.","work of art"]]],
+["VIII. Rewrite the sentences",[
+["39. I think action films are more interesting than comedies. (AS) → I think comedies are not ______.","as interesting as action films"],
+["40. There are six bottles of juice in the fridge. → How ______?","much juice is there in the fridge"]]]]},
+{title:"Practice Test 2",groups:[
+["IV. Verb form / Word form",[
+["21. Lan ______ collecting coins very much. (not like)","does not like / doesn't like"],
+["22. They ______ used paper for notebooks last Friday. (exchange)","exchanged"],
+["23. We saw many wonderful ______ at the exhibition. (paint)","paintings"],
+["24. This soup is very ______. I want some more. (taste)","tasty"]]],
+["V. Dictionary – Complete the phrases",[
+["25. Mai’s amazing dance helped her ______ at the school concert. She won the first prize.","steal the show"],
+["26. Our music club plans to ______ a show for parents.","put on"]]],
+["VIII. Rewrite the sentences",[
+["39. Our maths homework is more difficult than our history homework. (AS) → Our history homework is not ______.","as difficult as our maths homework"],
+["40. I need some butter for my pancakes. → How ______?","much butter do you need for your pancakes"]]]]},
+{title:"Practice Test 3",groups:[
+["IV. Verb form / Word form",[
+["21. Minh and Long ______ football in the school yard every day. (not play)","do not play / don't play"],
+["22. Our club ______ vegetables for the school canteen yesterday. (grow)","grew"],
+["23. Van Cao is one of the most famous Vietnamese ______. (compose)","composers"],
+["24. The fruit salad looked very ______. (colour)","colourful"]]],
+["V. Dictionary – Complete the phrases",[
+["25. After having only snacks all day, Nam needed ______ to feel full.","a square meal"],
+["26. Even when I am busy, I never ______. I always make time for breakfast, lunch and dinner.","skip a meal"]]],
+["VIII. Rewrite the sentences",[
+["39. This picture is not as bright as that picture. (THAN) → That picture is ______.","brighter than this picture"],
+["40. We need ten chairs for the party. → How ______?","many chairs do we need for the party"]]]]},
+{title:"Practice Test 4",groups:[
+["IV. Verb form / Word form",[
+["21. Gardening ______ children about responsibility. (teach)","teaches"],
+["22. The volunteers ______ much rubbish near the river last year. (not find)","did not find / didn't find"],
+["23. My sister likes ______ because she can take photos of nature. (photograph)","photography"],
+["24. The chicken is ______, so children can eat it easily. (bone)","boneless"]]],
+["V. Dictionary – Complete the phrases",[
+["25. Nobody has time to cook tonight, so we will ______ from a nearby restaurant.","order food"],
+["26. When we visited the night market, we enjoyed eating ______ from the stalls along the road.","street food"]]],
+["VIII. Rewrite the sentences",[
+["39. A play is usually not as long as a film. (THAN) → A film is usually ______.","longer than a play"],
+["40. She put a lot of sugar in her lemonade. → How ______?","much sugar did she put in her lemonade"]]]]}
+];
+let part=0;
+const $=s=>document.querySelector(s);
+function render(){const d=data[part];$("#title").textContent=d.title;$("#list").innerHTML="";document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",+b.dataset.part===part));
+let k=0;d.groups.forEach(([heading,qs])=>{let h=document.createElement("div");h.className="section";h.textContent=heading;$("#list").append(h);qs.forEach(([q,a])=>{k++;let el=document.createElement("div");el.className="question";el.innerHTML=`<div class="qtitle"><span class="num">${k}.</span>${q}</div><textarea aria-label="Câu trả lời" placeholder="Viết câu trả lời của bạn..."></textarea><div class="hint">Viết đầy đủ câu hoặc cụm từ phù hợp.</div><div class="answer"><b>Gợi ý đáp án:</b> ${a}</div>`;el.querySelector("textarea").addEventListener("input",update);$("#list").append(el)})});update()}
+function update(){const boxes=[...document.querySelectorAll("textarea")];$("#count").textContent=boxes.filter(x=>x.value.trim()).length+" câu đã viết"}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{part=+b.dataset.part;render()});
+$("#reveal").onclick=()=>document.querySelectorAll(".answer").forEach(x=>x.classList.add("show"));
+$("#hide").onclick=()=>document.querySelectorAll(".answer").forEach(x=>x.classList.remove("show"));
+$("#clear").onclick=()=>{if(confirm("Bạn có chắc muốn xóa toàn bộ câu trả lời trong đề này?")){document.querySelectorAll("textarea").forEach(x=>x.value="");update()}};
+render();
+</script>
+</body></html>
